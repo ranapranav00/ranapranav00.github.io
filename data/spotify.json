@@ -59,14 +59,6 @@
   ],
   "tracks": [
     {
-      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
-      "name": "Relax My Eyes",
-      "artist": "ANOTR, Abel Balder",
-      "album": "Relax My Eyes",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
-      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
-    },
-    {
       "id": "2IZxoVkMYXvSDZ9bJLKgZM",
       "name": "Virah",
       "artist": "Shankar-Ehsaan-Loy, Shankar Mahadevan",
@@ -75,12 +67,12 @@
       "url": "https://open.spotify.com/track/2IZxoVkMYXvSDZ9bJLKgZM"
     },
     {
-      "id": "5eWlwaw7MOWdw8QXEGhfN4",
-      "name": "Dhara Hogi",
-      "artist": "Shankar-Ehsaan-Loy, Shankar Mahadevan",
-      "album": "Bandish Bandits (Original Series Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27395d94edff0afa0f27e146b2e",
-      "url": "https://open.spotify.com/track/5eWlwaw7MOWdw8QXEGhfN4"
+      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
+      "name": "Relax My Eyes",
+      "artist": "ANOTR, Abel Balder",
+      "album": "Relax My Eyes",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
+      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
     },
     {
       "id": "4hFDFmMnSYZ32ssqNUOCjt",
@@ -91,12 +83,20 @@
       "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "id": "1TOQb1AwnZLzrAu4VXZUIO",
-      "name": "Garaj Garaj Jugalbandi",
-      "artist": "Shankar-Ehsaan-Loy, Farid Hasan, Mohammed Aman",
+      "id": "5eWlwaw7MOWdw8QXEGhfN4",
+      "name": "Dhara Hogi",
+      "artist": "Shankar-Ehsaan-Loy, Shankar Mahadevan",
       "album": "Bandish Bandits (Original Series Soundtrack)",
       "image": "https://i.scdn.co/image/ab67616d0000b27395d94edff0afa0f27e146b2e",
-      "url": "https://open.spotify.com/track/1TOQb1AwnZLzrAu4VXZUIO"
+      "url": "https://open.spotify.com/track/5eWlwaw7MOWdw8QXEGhfN4"
+    },
+    {
+      "id": "35dt2bP4CcBzepyufQbvYZ",
+      "name": "Fire Fire",
+      "artist": "Shimza, AR/CO, Kasango",
+      "album": "Fire Fire",
+      "image": "https://i.scdn.co/image/ab67616d0000b27398f9abc76dbf79360cf18533",
+      "url": "https://open.spotify.com/track/35dt2bP4CcBzepyufQbvYZ"
     }
   ]
 }
