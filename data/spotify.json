@@ -67,12 +67,20 @@
       "url": "https://open.spotify.com/track/2IZxoVkMYXvSDZ9bJLKgZM"
     },
     {
-      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
-      "name": "Relax My Eyes",
-      "artist": "ANOTR, Abel Balder",
-      "album": "Relax My Eyes",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
-      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
+      "id": "35dt2bP4CcBzepyufQbvYZ",
+      "name": "Fire Fire",
+      "artist": "Shimza, AR/CO, Kasango",
+      "album": "Fire Fire",
+      "image": "https://i.scdn.co/image/ab67616d0000b27398f9abc76dbf79360cf18533",
+      "url": "https://open.spotify.com/track/35dt2bP4CcBzepyufQbvYZ"
+    },
+    {
+      "id": "4uPNxgBmHtCzJTwyH4rW3T",
+      "name": "Ghar Aa Maahi (I’m Waiting For You)",
+      "artist": "Ana Rehman, Nikhita Gandhi, Shubham Shirule, Ankkit Singh, Suvarna Tiwari",
+      "album": "Bandish Bandits Season 2 (Original Series Soundtrack)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732603a939eec27fc90c962419",
+      "url": "https://open.spotify.com/track/4uPNxgBmHtCzJTwyH4rW3T"
     },
     {
       "id": "4hFDFmMnSYZ32ssqNUOCjt",
@@ -83,20 +91,12 @@
       "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
-      "id": "5eWlwaw7MOWdw8QXEGhfN4",
-      "name": "Dhara Hogi",
-      "artist": "Shankar-Ehsaan-Loy, Shankar Mahadevan",
-      "album": "Bandish Bandits (Original Series Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27395d94edff0afa0f27e146b2e",
-      "url": "https://open.spotify.com/track/5eWlwaw7MOWdw8QXEGhfN4"
-    },
-    {
-      "id": "35dt2bP4CcBzepyufQbvYZ",
-      "name": "Fire Fire",
-      "artist": "Shimza, AR/CO, Kasango",
-      "album": "Fire Fire",
-      "image": "https://i.scdn.co/image/ab67616d0000b27398f9abc76dbf79360cf18533",
-      "url": "https://open.spotify.com/track/35dt2bP4CcBzepyufQbvYZ"
+      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
+      "name": "Relax My Eyes",
+      "artist": "ANOTR, Abel Balder",
+      "album": "Relax My Eyes",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
+      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
     }
   ]
 }
