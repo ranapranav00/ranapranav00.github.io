@@ -36,16 +36,6 @@
       "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
     },
     {
-      "id": "3MekbRujJg5VZThubOlrkR",
-      "name": "Ninajirachi",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb6363b3a1630b8811a4d3d718",
-      "genres": [
-        "hyperpop",
-        "electroclash"
-      ],
-      "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
-    },
-    {
       "id": "7kNqXtgeIwFtelmRjWv205",
       "name": "John Summit",
       "image": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
@@ -55,9 +45,27 @@
         "edm"
       ],
       "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
+    },
+    {
+      "id": "3MekbRujJg5VZThubOlrkR",
+      "name": "Ninajirachi",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6363b3a1630b8811a4d3d718",
+      "genres": [
+        "hyperpop",
+        "electroclash"
+      ],
+      "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
     }
   ],
   "tracks": [
+    {
+      "id": "4hFDFmMnSYZ32ssqNUOCjt",
+      "name": "Magnetic",
+      "artist": "The Bausa",
+      "album": "Magnetic / Addicted To Your Love",
+      "image": "https://i.scdn.co/image/ab67616d0000b273158cbe80b9b9573b46d2b50f",
+      "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
+    },
     {
       "id": "2IZxoVkMYXvSDZ9bJLKgZM",
       "name": "Virah",
@@ -73,14 +81,6 @@
       "album": "Relax My Eyes",
       "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
       "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
-    },
-    {
-      "id": "4hFDFmMnSYZ32ssqNUOCjt",
-      "name": "Magnetic",
-      "artist": "The Bausa",
-      "album": "Magnetic / Addicted To Your Love",
-      "image": "https://i.scdn.co/image/ab67616d0000b273158cbe80b9b9573b46d2b50f",
-      "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
     },
     {
       "id": "4uPNxgBmHtCzJTwyH4rW3T",
