@@ -22,6 +22,15 @@
       "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
     },
     {
+      "id": "0Y5tJX1MQlPlqiwlOH1tJY",
+      "name": "Travis Scott",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
+      "genres": [
+        "rap"
+      ],
+      "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+    },
+    {
       "id": "0y59o4v8uw5crbN9M3JiL1",
       "name": "Badshah",
       "image": "https://i.scdn.co/image/ab6761610000e5ebc2b02f1ca1503fa275fb7a10",
@@ -45,27 +54,9 @@
         "edm"
       ],
       "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
-    },
-    {
-      "id": "3MekbRujJg5VZThubOlrkR",
-      "name": "Ninajirachi",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb6363b3a1630b8811a4d3d718",
-      "genres": [
-        "hyperpop",
-        "electroclash"
-      ],
-      "url": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
     }
   ],
   "tracks": [
-    {
-      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
-      "name": "Relax My Eyes",
-      "artist": "ANOTR, Abel Balder",
-      "album": "Relax My Eyes",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
-      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
-    },
     {
       "id": "4hFDFmMnSYZ32ssqNUOCjt",
       "name": "Magnetic",
@@ -73,6 +64,14 @@
       "album": "Magnetic / Addicted To Your Love",
       "image": "https://i.scdn.co/image/ab67616d0000b273158cbe80b9b9573b46d2b50f",
       "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
+    },
+    {
+      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
+      "name": "Relax My Eyes",
+      "artist": "ANOTR, Abel Balder",
+      "album": "Relax My Eyes",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
+      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
     },
     {
       "id": "2IZxoVkMYXvSDZ9bJLKgZM",
