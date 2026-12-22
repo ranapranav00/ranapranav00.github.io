@@ -44,11 +44,13 @@
       "url": "https://open.spotify.com/artist/0y59o4v8uw5crbN9M3JiL1"
     },
     {
-      "id": "2yNNYQBChuox9A5Ka93BIn",
-      "name": "HUNTR/X",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736c1334650ced0e28f0b2e13f",
-      "genres": [],
-      "url": "https://open.spotify.com/artist/2yNNYQBChuox9A5Ka93BIn"
+      "id": "5K4W6rqBFWDnAN6FQUkS6x",
+      "name": "Kanye West",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb6e835a500e791bf9c27a422a",
+      "genres": [
+        "rap"
+      ],
+      "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
     }
   ],
   "tracks": [
@@ -85,12 +87,12 @@
       "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
     },
     {
-      "id": "02sy7FAs8dkDNYsHp4Ul3f",
-      "name": "Soda Pop",
-      "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
-      "album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
-      "url": "https://open.spotify.com/track/02sy7FAs8dkDNYsHp4Ul3f"
+      "id": "6KqM3xmPIDonsTjCSGrrr5",
+      "name": "TOO COOL TO BE CARELESS",
+      "artist": "PAWSA",
+      "album": "TOO COOL TO BE CARELESS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732ae2ed5bc30ffd941d29d4ac",
+      "url": "https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5"
     }
   ]
 }
