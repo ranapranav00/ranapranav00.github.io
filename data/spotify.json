@@ -19,16 +19,15 @@
       "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
     },
     {
-      "id": "0L5GV6LN8SWWUWIdBbTLTZ",
-      "name": "Shankar-Ehsaan-Loy",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb3db0499a689aa9b4a47ebba3",
+      "id": "7kNqXtgeIwFtelmRjWv205",
+      "name": "John Summit",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
       "genres": [
-        "bollywood",
-        "desi",
-        "sufi",
-        "hindi pop"
+        "house",
+        "tech house",
+        "edm"
       ],
-      "url": "https://open.spotify.com/artist/0L5GV6LN8SWWUWIdBbTLTZ"
+      "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
     },
     {
       "id": "0y59o4v8uw5crbN9M3JiL1",
@@ -62,22 +61,6 @@
       "url": "https://open.spotify.com/track/7IcgvSCAHWBIa0UUPlxZwA"
     },
     {
-      "id": "4uPNxgBmHtCzJTwyH4rW3T",
-      "name": "Ghar Aa Maahi (I’m Waiting For You)",
-      "artist": "Ana Rehman, Nikhita Gandhi, Shubham Shirule, Ankkit Singh, Suvarna Tiwari",
-      "album": "Bandish Bandits Season 2 (Original Series Soundtrack)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732603a939eec27fc90c962419",
-      "url": "https://open.spotify.com/track/4uPNxgBmHtCzJTwyH4rW3T"
-    },
-    {
-      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
-      "name": "Relax My Eyes",
-      "artist": "ANOTR, Abel Balder",
-      "album": "Relax My Eyes",
-      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
-      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
-    },
-    {
       "id": "4pk5rRwrqu5eRruS5KYz1t",
       "name": "World, Hold On (Children of the Sky)",
       "artist": "Bob Sinclar, Steve Edwards",
@@ -92,6 +75,22 @@
       "album": "Magnetic / Addicted To Your Love",
       "image": "https://i.scdn.co/image/ab67616d0000b273158cbe80b9b9573b46d2b50f",
       "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
+    },
+    {
+      "id": "5u4hhtZ7f4rWkMZEZcTKrH",
+      "name": "Relax My Eyes",
+      "artist": "ANOTR, Abel Balder",
+      "album": "Relax My Eyes",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eedb2366a9c2fbb8503c703e",
+      "url": "https://open.spotify.com/track/5u4hhtZ7f4rWkMZEZcTKrH"
+    },
+    {
+      "id": "02sy7FAs8dkDNYsHp4Ul3f",
+      "name": "Soda Pop",
+      "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee, KPop Demon Hunters Cast",
+      "album": "KPop Demon Hunters (Soundtrack from the Netflix Film)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4",
+      "url": "https://open.spotify.com/track/02sy7FAs8dkDNYsHp4Ul3f"
     }
   ]
 }
