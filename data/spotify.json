@@ -12,15 +12,6 @@
       "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
     },
     {
-      "id": "4p5WgeiPSPpqPDs7T6OkWf",
-      "name": "ANOTR",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb48b2dcdf9a2e05e01694cc57",
-      "genres": [
-        "house"
-      ],
-      "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
-    },
-    {
       "id": "0Y5tJX1MQlPlqiwlOH1tJY",
       "name": "Travis Scott",
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
@@ -28,6 +19,15 @@
         "rap"
       ],
       "url": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY"
+    },
+    {
+      "id": "4p5WgeiPSPpqPDs7T6OkWf",
+      "name": "ANOTR",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb48b2dcdf9a2e05e01694cc57",
+      "genres": [
+        "house"
+      ],
+      "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
     },
     {
       "id": "5K4W6rqBFWDnAN6FQUkS6x",
@@ -82,12 +82,12 @@
       "url": "https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5"
     },
     {
-      "id": "4hFDFmMnSYZ32ssqNUOCjt",
-      "name": "Magnetic",
-      "artist": "The Bausa",
-      "album": "Magnetic / Addicted To Your Love",
-      "image": "https://i.scdn.co/image/ab67616d0000b273158cbe80b9b9573b46d2b50f",
-      "url": "https://open.spotify.com/track/4hFDFmMnSYZ32ssqNUOCjt"
+      "id": "5TbTOkgK8UAjtjIuIVPAjE",
+      "name": "DON'T BELIEVE IT",
+      "artist": "John Summit, Absolutely",
+      "album": "CTRL ESCAPE",
+      "image": "https://i.scdn.co/image/ab67616d0000b273edd455c68b4f20c12a76c8c6",
+      "url": "https://open.spotify.com/track/5TbTOkgK8UAjtjIuIVPAjE"
     }
   ]
 }
