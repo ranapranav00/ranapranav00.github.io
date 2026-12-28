@@ -1,17 +1,6 @@
 {
   "artists": [
     {
-      "id": "7kNqXtgeIwFtelmRjWv205",
-      "name": "John Summit",
-      "image": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
-      "genres": [
-        "house",
-        "tech house",
-        "edm"
-      ],
-      "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
-    },
-    {
       "id": "0Y5tJX1MQlPlqiwlOH1tJY",
       "name": "Travis Scott",
       "image": "https://i.scdn.co/image/ab6761610000e5eb19c2790744c792d05570bb71",
@@ -28,6 +17,17 @@
         "house"
       ],
       "url": "https://open.spotify.com/artist/4p5WgeiPSPpqPDs7T6OkWf"
+    },
+    {
+      "id": "7kNqXtgeIwFtelmRjWv205",
+      "name": "John Summit",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb20662b32f3dbabad755dfb53",
+      "genres": [
+        "house",
+        "tech house",
+        "edm"
+      ],
+      "url": "https://open.spotify.com/artist/7kNqXtgeIwFtelmRjWv205"
     },
     {
       "id": "5K4W6rqBFWDnAN6FQUkS6x",
@@ -66,14 +66,6 @@
       "url": "https://open.spotify.com/track/5uaHSOou5ernQBKhfVse1f"
     },
     {
-      "id": "6KqM3xmPIDonsTjCSGrrr5",
-      "name": "TOO COOL TO BE CARELESS",
-      "artist": "PAWSA",
-      "album": "TOO COOL TO BE CARELESS",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732ae2ed5bc30ffd941d29d4ac",
-      "url": "https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5"
-    },
-    {
       "id": "4pk5rRwrqu5eRruS5KYz1t",
       "name": "World, Hold On (Children of the Sky)",
       "artist": "Bob Sinclar, Steve Edwards",
@@ -88,6 +80,14 @@
       "album": "CTRL ESCAPE",
       "image": "https://i.scdn.co/image/ab67616d0000b273edd455c68b4f20c12a76c8c6",
       "url": "https://open.spotify.com/track/5TbTOkgK8UAjtjIuIVPAjE"
+    },
+    {
+      "id": "6KqM3xmPIDonsTjCSGrrr5",
+      "name": "TOO COOL TO BE CARELESS",
+      "artist": "PAWSA",
+      "album": "TOO COOL TO BE CARELESS",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732ae2ed5bc30ffd941d29d4ac",
+      "url": "https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5"
     }
   ]
 }
